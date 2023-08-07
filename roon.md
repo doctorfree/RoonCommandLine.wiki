@@ -1,4 +1,5 @@
 # NAME
+
 roon - Command line control of the Roon Audio System
 
 # SYNOPSIS
@@ -6,7 +7,8 @@ roon - Command line control of the Roon Audio System
 **roon** [ **-EuU** ] [ **-L** ] [ **-S** ] [ **-l** albums | artists | artalbums | composers | genres | genalbums | genartists | playlists | tags | zones ] [ **-A** album ] [ **-a** artist ] [ **-C** composer ] [ **-g** genre ] [ **-p** playlist ] [ **-r** radio ] [ **-t** tag ] [ **-s** search ] [-v volume] [ **-z** zone ] [ **-G** zone_group ] [ **-c** group | ungroup | play | play_all | pause | pause_all | stop | stop_all | next | previous | shuffle | repeat | mute | mute_all ] [ **-T** track ]
 
 # DESCRIPTION
-The *roon* command acts as a front-end for executing the RoonCommandLine
+
+The _roon_ command acts as a front-end for executing the RoonCommandLine
 project commands to provide Command Line control of the Roon Audio System
 over a local area network. Roon Command Line commands utilize the
 Python Roon API to communicate with the Roon Core.
@@ -58,7 +60,7 @@ All commands and playback can target a specified Roon output zone.
 package resides entirely on other systems within your local area network.
 
 Additional detail and info can be found in the
-[RoonCommandLine Wiki](https://github.com/doctorfree/RoonCommandLine/-/wikis/home).
+[RoonCommandLine Wiki](https://github.com/doctorfree/RoonCommandLine/wikis/home).
 
 # COMMAND LINE OPTIONS
 
@@ -139,6 +141,7 @@ Special search term `__all__` matches all entries
 Special name **default** plays the default setting in `roon_api.ini`
 
 # CONFIGURATION
+
 Roon utilizes two configuration files, **/usr/local/Roon/etc/pyroonconf**
 and **/usr/local/Roon/etc/roon_api.ini**
 
@@ -175,6 +178,7 @@ SSH public key authentication but restricts your use of the RoonCommandLine
 tools to the system on which they are installed.
 
 # EXAMPLES
+
 **roon -a "Deep Purple"**
 : Play artist
 
@@ -228,22 +232,26 @@ For example, to play the album 'Love Bomb':
 **roon -A "Love Bomb"**
 
 # AUTHORS
-Written by Ron Record github@ronrecord.com
+
+Written by Ron Record <github@ronrecord.com>
 
 # LICENSING
+
 RoonCommandLine is distributed under an Open Source license.
 See the file LICENSE in the RoonCommandLine source distribution
 for information on terms &amp; conditions for accessing and
 otherwise using RoonCommandLine.
 
 # BUGS
-Submit bug reports online at: https://github.com/doctorfree/RoonCommandLine/issues
+
+Submit bug reports online at: <https://github.com/doctorfree/RoonCommandLine/issues>
 
 # SEE ALSO
+
 **clone_pyroon**(1), **get_core_ip**(1), **get_zone_info**(1), **get_zones**(1), **list_albums**(1), **list_artist_albums**(1), **list_artists**(1), **list_composers**(1), **list_genre_albums**(1), **list_genre_artists**(1), **list_genres**(1), **list_playlists**(1), **list_radio**(1), **list_tags**(1), **list_zones**(1), **play_album**(1), **play_artist**(1), **play_artist_album**(1), **play_artist_track**(1), **play_composer**(1), **play_genre**(1), **play_genre_album**(1), **play_genre_artist**(1), **play_playlist**(1), **play_radio**(1), **play_tag**(1), **roon**(1), **set_volume**(1), **set_zone**(1), **set_zone_group**(1), **zone_command**(1)
 
-Full documentation, installation packages, and sources at: https://github.com/doctorfree/RoonCommandLine
+Full documentation, installation packages, and sources at: <https://github.com/doctorfree/RoonCommandLine>
 
-Information on the Roon Core System can be found at https://roonlabs.com/
+Information on the Roon Core System can be found at <https://roonlabs.com/>
 
 The Roon Command Line utilities utilize the [Python Roon API](https://github.com/pavoni/pyroon) to communicate with the Roon Core System.

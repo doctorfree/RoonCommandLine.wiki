@@ -23,12 +23,12 @@ using Google Assistant and the setup precedure required.
 1. [Google Assistant Setup](#google-assistant-setup)
 1. [Google Assistant Roon Control Setup](#google-assistant-roon-control-setup)
 1. [RoonCommandLine Setup](#rooncommandline-setup)
-    1. [RoonCommandLine Requirements](#rooncommandline-requirements)
-    1. [RoonCommandLine Installation](#rooncommandline-installation)
-        1. [Debian Package installation](#debian-package-installation)
-        1. [RPM Package installation](#rpm-package-installation)
-        1. [Mac OS X installation](#mac-os-x-installation)
-        1. [Post installation configuration](#post-installation-configuration)
+   1. [RoonCommandLine Requirements](#rooncommandline-requirements)
+   1. [RoonCommandLine Installation](#rooncommandline-installation)
+      1. [Debian Package installation](#debian-package-installation)
+      1. [RPM Package installation](#rpm-package-installation)
+      1. [Mac OS X installation](#mac-os-x-installation)
+      1. [Post installation configuration](#post-installation-configuration)
 1. [MirrorCommand Setup](#mirrorcommand-setup)
 1. [MirrorCommand Installation](#mirrorcommand-installation)
 1. [MagicMirror Configuration](#magicmirror-configuration)
@@ -73,6 +73,7 @@ following the instructins at the
 [MMM-Detector wiki](http://wiki.bugsounet.fr/en/MMM-Detector).
 
 ### Google Assistant Roon Control Setup
+
 After activating and configuring MMM-GoogleAssistant and MMM-Detector it is now
 time to tackle setting up Roon control with Google Assistant. Test the initial
 MMM-GoogleAssistant setup by saying something like "Hey Google" or "OK Google"
@@ -81,6 +82,7 @@ should wake up and listen. Then say something like "What time is it" and verify
 that you get a response from Google Assistant. It it's working we can proceed.
 
 ### RoonCommandLine Setup
+
 Voice control of Roon as described in this document requires the
 use of a command line interface to issue the Roon commands. This is
 accomplished with the
@@ -89,7 +91,7 @@ package which contains a shell command that acts as a frontend to
 the [Python Roon API](https://github.com/pavoni/pyroon).
 
 See the
-[RoonCommandLine README](https://github.com/doctorfree/RoonCommandLine/-/blob/master/README.md)
+[RoonCommandLine README](https://github.com/doctorfree/RoonCommandLine/blob/master/README.md)
 for an overview of this package and documentation on its installation,
 configuration, and use.
 
@@ -97,7 +99,7 @@ configuration, and use.
 
 RoonCommandLine can be installed on either Linux or Mac OS X systems.
 It requires a [Roon Core System](https://roonlabs.com/) reachable on the
-local network, [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)),
+local network, [Bash](<https://en.wikipedia.org/wiki/Bash_(Unix_shell)>),
 [Python 3](https://www.python.org/), and the
 [Python Roon API](https://github.com/pavoni/pyroon). The Python Roon API
 will be installed as part of the RoonCommandLine installation process.
@@ -106,7 +108,7 @@ Ensure that a Roon Core System is running on the local area network and
 Python 3 is installed on the Linux or Mac on which you wish to install
 the RoonCommandLine package. Most modern Linux systems will have Python 3
 already installed. A good guide for installing Python 3 on Mac OS X can
-be found at https://docs.python-guide.org/starting/install3/osx/
+be found at <https://docs.python-guide.org/starting/install3/osx/>
 
 #### RoonCommandLine Installation
 
@@ -128,14 +130,16 @@ contents of the file `/etc/os-release`.
 
 To install on a Debian based Linux system, download the latest Debian format
 package from the
-[RoonCommandLine Releases](https://github.com/doctorfree/RoonCommandLine/-/releases).
+[RoonCommandLine Releases](https://github.com/doctorfree/RoonCommandLine/releases).
 
 Install the RoonCommandLine package by executing the command
 
 ```bash
 sudo apt install ./RoonCommandLine_<version>-<release>.deb
 ```
+
 or
+
 ```console
 sudo dpkg -i ./RoonCommandLine_<version>-<release>.deb
 ```
@@ -148,14 +152,16 @@ openSUSE, OpenMandriva, Mandrake Linux, Red Hat Linux, and Oracle Linux.
 
 To install on an RPM based Linux system, download the latest RPM format
 package from the
-[RoonCommandLine Releases](https://github.com/doctorfree/RoonCommandLine/-/releases).
+[RoonCommandLine Releases](https://github.com/doctorfree/RoonCommandLine/releases).
 
 Install the RoonCommandLine package by executing the command
 
 ```bash
 sudo yum localinstall ./RoonCommandLine_<version>-<release>.rpm
 ```
+
 or
+
 ```console
 sudo rpm -i ./RoonCommandLine_<version>-<release>.rpm
 ```
@@ -210,22 +216,24 @@ Note also that should you change the name of a Roon audio device in the future
 then that name change will also need to be reflected in the `roon_api.ini` groupings.
 
 ### MirrorCommand Setup
+
 Many Google Assistant voice triggers are preconfigured as MMM-GoogleAssistant
 recipes in the [MirrorCommand package](https://github.com/doctorfree/MirrorCommand).
 Installation of MirrorCommand is not required but greatly eases initial setup
 of the Google Assistant recipes for voice control of Roon. Installation is
 recommended. See the
-[MirrorCommand README](https://github.com/doctorfree/MirrorCommand/-/blob/master/README)
+[MirrorCommand README](https://github.com/doctorfree/MirrorCommand/blob/master/README)
 for installation and setup instructions. The initial installation is similar to
 that for the RoonCommandLine package:
 
 ### MirrorCommand Installation
+
 Many Google Assistant voice triggers are preconfigured as MMM-GoogleAssistant
 To install MirrorCommand on the MagicMirror system:
 
-[Download the latest Debian or RPM format packages](https://github.com/doctorfree/MirrorCommand/-/releases)
+[Download the latest Debian or RPM format packages](https://github.com/doctorfree/MirrorCommand/releases)
 
-**NOTE:** The automated configuration requires access to some X11 graphical utilities. Depending upon your system's X11 configuration, it may be necessary to grant the *root* user access to the display. To do so, prior to installation issue the command:
+**NOTE:** The automated configuration requires access to some X11 graphical utilities. Depending upon your system's X11 configuration, it may be necessary to grant the _root_ user access to the display. To do so, prior to installation issue the command:
 
 `xhost +si:localuser:root`
 
@@ -234,11 +242,13 @@ or grant everyone access with
 `xhost +`
 
 Install the package on Debian based systems by executing the command
+
 ```bash
 sudo apt install ./MirrorCommand_<version>-<release>.deb
 ```
 
 Install the package on RPM based systems by executing the command
+
 ```bash
 sudo yum localinstall ./MirrorCommand-<version>-<release>.rpm
 ```
@@ -254,6 +264,7 @@ modules if you have not already installed MagicMirror. This automated installati
 and configuration of MagicMirror and modules is the preferred installation procedure.
 
 ### MagicMirror Configuration
+
 MagicMirror with the MirrorCommand package uses config files in
 `/usr/local/MagicMirror/config/` to control the behavior of the MagicMirror.
 The MirrorCommand package installs many preconfigured MagicMirror config
@@ -265,6 +276,7 @@ Google Assistant recipe in your MagicMirror config file to enable the
 preconfigured Roon voice commands.
 
 ### Activate Roon Voice Control
+
 Once a MagicMirror config file has been created with the `RoonCommand.js`
 Google Assistant recipe included in the `recipes:` section of the
 MMM-GoogleAssistant module, activate Roon voice control via the command line.
@@ -313,6 +325,7 @@ Stop playback by saying "computer, music stop". If this is working try something
 a little more difficult like "computer, play artist Deep Purple".
 
 ### References
+
 - [MagicMirror](https://magicmirror.builders/)
 - [MMM-GoogleAssistant wiki](http://wiki.bugsounet.fr/en/MMM-GoogleAssistant)
 - [MMM-Detector wiki](http://wiki.bugsounet.fr/en/MMM-Detector)

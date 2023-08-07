@@ -18,11 +18,11 @@ Welcome to the RoonCommandLine wiki
 
 ## Pages
 
-- [RoonCommandLine Contents](https://github.com/doctorfree/RoonCommandLine/-/wikis/RoonCommandLine-Contents)
+- [RoonCommandLine Contents](https://github.com/doctorfree/RoonCommandLine/wikis/RoonCommandLine-Contents)
 
 ## Articles
 
-- [Introduction to Using the Command Line](https://github.com/doctorfree/RoonCommandLine/-/wikis/Introduction-to-Using-the-Command-Line)
+- [Introduction to Using the Command Line](https://github.com/doctorfree/RoonCommandLine/wikis/Introduction-to-Using-the-Command-Line)
 - [Voice Activated Roon Control](Voice-Activated-Roon-Control)
   - [Roon Voice Commands with Siri](Roon-Voice-Commands-with-Siri)
   - [Roon Voice Commands with Google Assistant](Roon-Voice-Commands-with-GA)
